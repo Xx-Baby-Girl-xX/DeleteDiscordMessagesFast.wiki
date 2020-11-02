@@ -27,7 +27,6 @@ _Opera:_ ````Tampermonkey or Violentmonkey````
 **5.** ````Click on the blue buttons near Authorization, Author and Channel.````
 ````(Optional: getting authToken, authorId, channelId and messageId manually)````
 
-**6.**
+**6.** ````Click the START button.````
 ***
- ````Click the START button.````
 ![](https://user-images.githubusercontent.com/3372598/86538983-b60c7980-becf-11ea-8cad-1a33950e77fc.gif)
